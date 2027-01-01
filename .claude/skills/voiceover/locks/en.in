@@ -1,0 +1,7 @@
+# English voice (Kokoro) + the vo command itself. Python 3.14.
+kokoro-onnx==0.4.7
+onnxruntime==1.32.0
+numpy==2.4.1
+soundfile==0.14.0
+espeakng-loader==0.2.4
+imageio-ffmpeg

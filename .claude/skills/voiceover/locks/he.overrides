@@ -1,0 +1,12 @@
+# chatterbox-tts pins versions with published code-execution flaws
+# (transformers 5.2.0: CVE-2026-4372; torch 2.6.0: CVE-2026-24747). These fix them.
+torch==2.13.0
+torchaudio==2.11.1
+transformers==5.25.1
+safetensors>=0.5.3
+numpy==1.26.4
+# declared by chatterbox-tts but unused for Hebrew
+gradio ; python_version < "3"
+spacy-pkuseg ; python_version < "3"
+pykakasi ; python_version < "3"
+pre-commit ; python_version < "3"
