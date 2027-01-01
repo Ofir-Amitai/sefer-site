@@ -19,3 +19,7 @@ Before creating a ClickUp task, a PR, a GitHub ruleset or any other record in an
 ## Tests
 
 When you write or change a test, follow the `test-review` skill's classes: no expected value taken from the code under test, no assertions on log text, call counts or which guard fired, no pinned tuning constants, and no fake that cannot fail the way the real one can. Check the new test against them before finishing. A project rule that restricts when tests may be added still wins.
+
+## Skills sync pull requests
+
+The skills sync sets `local-ci` to passed on its own pull requests (label `shared-ci`), which hold synced files only. This is the one exception to a repo's rule against setting that status by hand; the label alone passes nothing.
