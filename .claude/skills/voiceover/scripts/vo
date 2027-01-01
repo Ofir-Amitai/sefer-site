@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Local voice-over command. Run with no arguments for usage.
+export VOICEOVER_HOME="${VOICEOVER_HOME:-$HOME/.local/share/voiceover}"
+py="$VOICEOVER_HOME/en/bin/python"
+here="$(cd "$(dirname "$0")" && pwd)"
+[[ -x "$py" ]] || { echo "vo: engine not installed; run: bash $(dirname "$here")/install.sh" >&2; exit 3; }
+exec "$py" "$here/vo.py" "$@"

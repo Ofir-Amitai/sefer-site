@@ -1,0 +1,12 @@
+# Hebrew voice (Chatterbox), nikud (Dicta) and speech-to-text check. Python 3.11.
+chatterbox-tts==0.1.7
+dicta-onnx==1.0.9
+onnxruntime==1.21.1
+librosa==0.11.0
+soundfile==0.14.0
+resemble-perth==1.0.1
+faster-whisper==1.2.1
+# resemble-perth imports pkg_resources, which setuptools 81 removed
+setuptools<81
+# last version that works with numpy 1.26 (the numpy override hides the conflict)
+ml-dtypes==0.5.4

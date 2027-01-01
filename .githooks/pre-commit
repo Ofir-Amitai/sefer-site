@@ -1,0 +1,5 @@
+#!/bin/sh
+# Scans the checkout with the SupportCloudial/shared-ci malware guard before every commit; a finding,
+# or a guard that cannot run, blocks the commit. Claude Code enables this hook at session start;
+# by hand, once per clone: sh .cloudial/install-hooks.sh
+exec sh "$(git rev-parse --show-toplevel)/.cloudial/malware-guard.sh"
