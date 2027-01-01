@@ -10,6 +10,6 @@ These go to Opus when no Opus-pinned skill is handling them:
 - Data migrations, auth, security, signing, or release configuration
 - Reviewing work another session or agent did: a reviewer on the same model tends to miss the same things
 
-These stay on Sonnet: building a planned feature, however many files it touches, a bug whose cause is known, layout or text tweaks, content edits (prayer text, strings), docs, code searches and reading.
+These stay on Sonnet: building a planned feature, however many files it touches, a bug whose cause is known, layout or text tweaks, content edits (prayer text, strings), including large generated batches such as dictionary entries, docs, code searches and reading.
 
 On Sonnet, delegate Opus work to the `opus-worker` agent with a self-contained brief. On Opus, do the work directly. When starting a session or subagent, name Opus explicitly for Opus work; otherwise leave the default (Sonnet). A Sonnet session cannot start an Opus session: use `opus-worker` or ask the user. When you delegate, say so in one line.
